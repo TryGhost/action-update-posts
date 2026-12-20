@@ -27,8 +27,8 @@
     "@tryghost/pro-ship": "2.0.5",
     "@vercel/ncc": "0.45.1",
     "@vitest/coverage-v8": "5.1.2",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
     "vitest": "5.1.2"
   },
   "dependencies": {
